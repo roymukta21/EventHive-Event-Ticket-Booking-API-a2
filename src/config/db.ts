@@ -13,6 +13,7 @@ const requiresSSL =
 export const pool = new Pool({
   connectionString: env.DATABASE_URL,
   ssl: requiresSSL ? { rejectUnauthorized: false } : undefined,
+  max: isProduction ? 3 : 10,
 });
 
 export const initDB = async (): Promise<void> => {

@@ -6,9 +6,9 @@ A scalable, modular, production-ready backend platform for managing community ev
 
 ## 🚀 Live Deployment & Links
 
-- **Live Deployment URL (Vercel / Render):** `https://eventhive-api.vercel.app` (or your deployed URL)
-- **GitHub Repository:** `https://github.com/yourusername/eventhive-api`
-- **Technical Interview Video:** `https://youtu.be/your-video-link` or `https://drive.google.com/file/d/...`
+- **Live Deployment URL (Vercel / Render):** `https://event-hive-event-ticket-booking-api.vercel.app` 
+- **GitHub Repository:** `https://github.com/roymukta21/EventHive-Event-Ticket-Booking-API-a2.git`
+- **Technical Interview Video:** `https://drive.google.com/file/d/10rDSmmVH8hNOZUpHVp-Aq-vWyFAFU1Pq/view?usp=drive_link`
 
 ---
 
