@@ -86,8 +86,7 @@ The ER diagram illustrates the database structure, primary keys, foreign keys, a
 ### 6. SQL Queries and Explanations
 
 All four SQL queries are available in the
-[`queries.sql`](https://github.com/roymukta21/EventHive-Event-Ticket-Booking-API-a2/blob/main/queries.sql)
-file in this repository.
+[`queries.sql`](./queries.sql) file in this repository.
 
 #### Query 1: Retrieve Booking Information
 
